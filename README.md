@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Md Arif Almas Khan: Robotics, IoT, Software"/></p>
+<p align="center"><img src="header.svg" width="100%" alt="Md Arif Almas Khan: Robotics, IoT, Software"/></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=khanarifalmas-blip&label=Profile%20views&color=0b7a35&style=for-the-badge" alt="Profile views"/></p>
 
@@ -10,13 +10,13 @@ B.Tech Computer Science & Engineering (AI & ML) student and aspiring engineer. I
 - 🌱 Learning: **PCB design, 3D CAD design, programming languages**
 - 📫 Reach me: **khanarifalmas@gmail.com**
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 ## 🚁 Drone Bay
 
-<p align="center"><img src="assets/drone.svg" width="100%" alt="Animated drone flying in and breaking into parts"/></p>
+<p align="center"><img src="drone.svg" width="100%" alt="Animated drone flying in and breaking into parts"/></p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 ## 🛠️ Projects on My Bench
 
@@ -29,7 +29,7 @@ B.Tech Computer Science & Engineering (AI & ML) student and aspiring engineer. I
 
 🎓 **Completed:** Adamas TechCraft 2026, Industry 4.0 Internship (drones, 3D printing, CNC, ESP32 robotics)
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 ## ⚡ Languages and Tools
 
@@ -50,7 +50,7 @@ B.Tech Computer Science & Engineering (AI & ML) student and aspiring engineer. I
 <img src="https://img.shields.io/badge/Figma-0B3D1E?style=for-the-badge&logo=figma&logoColor=39FF6A" alt="Figma"/>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 ## 📊 Streak
 
