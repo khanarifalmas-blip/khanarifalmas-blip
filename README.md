@@ -1,3 +1,8 @@
+<img width="900" height="240" alt="header" src="https://github.com/user-attachments/assets/a9888913-41b8-4011-be96-1ce6fae71be3" />
+<img width="900" height="900" alt="esp32" src="https://github.com/user-attachments/assets/ac6bd5bf-db27-405d-ba84-b11dbe4e3a33" />
+<img width="900" height="820" alt="drone" src="https://github.com/user-attachments/assets/ade4df0c-4fd4-4de1-aed8-b4820e6f3fb4" />
+<img width="900" height="6" alt="divider" src="https://github.com/user-attachments/assets/1bce9b4f-f3ff-4908-9e19-aaac28192ec4" />
+
 <p align="center"><img src="assets/header.svg" width="100%" alt="Md Arif Almas Khan: Robotics, IoT, Software"/></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=khanarifalmas-blip&label=Profile%20views&color=0b7a35&style=for-the-badge" alt="Profile views"/></p>
 🟢 About Me
